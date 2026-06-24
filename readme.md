@@ -36,7 +36,7 @@ Este proyecto tiene como objetivo automatizar pruebas funcionales del sitio web 
 
 ## Instalacion
 
-`git clone https://github.com/acrux1971/preentrega_automatizacion_qa.git`
+`git clone https://github.com/acrux1971/trabajo_final_automatizacion_qa.git`
 
 
 ## Instalacion dependencias
